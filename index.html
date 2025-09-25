@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Layout3</title>
+        <meta charset="utf-8">
+        <style>
+        body {
+            width: 576px; 
+            height: 5822px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+
+        .header { 
+            display: flex; 
+            justify-content: space-around; 
+            align-items: center;
+            margin:5px;
+            padding:10px;
+            gap: 30px;
+            font-family: "Be Vietnam Pro", sans-serif;
+        }
+        #menu { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background-color: #E2E2E2; 
+            margin: 5px; 
+            padding: 10px; 
+            font-size: 20px; 
+            border-radius: 8px; 
+            height: 36px; 
+            width: 66px; 
+            text-align: center;
+        }
+        #logo { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background-color: #E2E2E2; 
+            margin: 5px; 
+            padding: 10px; 
+            font-size: 20px; 
+            border-radius: 8px; 
+            height: 42px; 
+            width: 140px; 
+            text-align: center;
+        }
+        #button { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background-color: #E2E2E2; 
+            margin: 5px; 
+            padding: 10px; 
+            font-size: 20px; 
+            border-radius: 8px; 
+            height: 36px; 
+            width: 78px; 
+            text-align: center;
+        }
+
+        .container { 
+            display:flex;  
+            flex-wrap: wrap;
+            background-color: #f1f1f1; 
+            height: 878px; 
+            width: 100%; 
+            justify-content: center; 
+            gap: 40px;
+            font-family: "Be Vietnam Pro", sans-serif;
+        }
+        #image {
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            text-align: center;
+            margin-top:8%;
+            background-color: #E2E2E2; 
+            font-size: 20px; 
+            border-radius: 8px; 
+            width: 546px; 
+            height: 491px; 
+        }
+        #content {
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            text-align: center; 
+            margin-bottom:9%;
+            background-color: #E2E2E2; 
+            font-size: 20px; 
+            border-radius: 8px; 
+            width: 546px;
+            height: 267px; 
+        }
+        
+        .container1 { 
+            display: flex; 
+            flex-wrap: wrap;
+            justify-content: center; 
+            align-items: center;
+            margin:5px;
+            padding:10px;
+            gap: 30px;
+            font-family: "Be Vietnam Pro", sans-serif;
+        }
+        #title1 { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background-color: #e2e2e2; 
+            margin: 10px; 
+            padding: 10px; 
+            height: 60px; 
+            width: 546px; 
+            border-radius: 8px; 
+            font-size: 20px; 
+            text-align: center;
+        }
+
+        #item1 { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background-color: #e2e2e2; 
+            margin: 5px; 
+            padding: 10px; 
+            height: 420px; 
+            width: 546px; 
+            border-radius: 8px; 
+            font-size: 20px; 
+            text-align: center;
+        }
+
+        .container2 { 
+            display:flex;  
+            flex-wrap: wrap; 
+            background-color: #f1f1f1; 
+            height: 1140px; 
+            width: 100%; 
+            justify-content: flex-start;
+            gap: 20px;
+            font-family: "Be Vietnam Pro", sans-serif;
+        }
+        #title2 { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background-color: #e2e2e2; 
+            margin: 10px; 
+            padding: 10px; 
+            height: 60px; 
+            width: 546px; 
+            border-radius: 8px; 
+            font-size: 20px; 
+            text-align: center;
+        }
+
+        #item2 { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            background-color: #e2e2e2; 
+            height:300px; 
+            width: 220px; 
+            margin-left: 4.5%;
+            padding: 10px;
+            border-radius: 8px; 
+            font-size: 20px; 
+            text-align: center; 
+        }
+
+        .container3 { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            margin:5px;
+            padding:10px;
+            gap: 30px;
+            font-family: "Be Vietnam Pro", sans-serif;
+        }
+         #title3 { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background-color: #e2e2e2; 
+            margin: 10px; 
+            padding: 10px;
+            height: 60px; 
+            width: 546px; 
+            border-radius: 8px; 
+            font-size: 20px; 
+            text-align: center;
+        }
+      
+        #item3 { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            background-color: #e2e2e2; 
+            margin: 5px; 
+            padding: 10px; 
+            height:300px; 
+            width: 258px; 
+            border-radius: 8px; 
+            font-size: 20px; 
+            text-align: center;
+        }
+
+        .footer {
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            margin-top:30px;
+            padding:10px;
+            gap: 30px;
+            height: 72px;
+            width: 100%;
+            font-family: "Be Vietnam Pro", sans-serif;
+            background-color: #d9d9d9;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <div id="menu">Menu</div>
+            <div id="logo">Logo</div>
+            <div id="button">Button</div>
+        </div>
+        <div class="container"> 
+            <div id="image">Image</div> 
+            <div id="content">Content</div>
+        </div>
+        <div class="container1">
+            <div id="title1">Title</div>
+        </div>
+        <div class="container1">
+            <div id="item1">Item</div>
+            <div id="item1">Item</div>
+            <div id="item1">Item</div>
+            <div id="item1">Item</div>
+            <div id="item1">Item</div>
+            <div id="item1">Item</div>
+        </div>  
+        <div class="container2">
+            <div id="title2">Title</div>
+            <div id="item2">Item</div>
+            <div id="item2">Item</div>
+            <div id="item2">Item</div>
+            <div id="item2">Item</div>
+            <div id="item2">Item</div>
+        </div>   
+        <div class="container3">
+            <div id="title3">Title</div>   
+        </div>
+        <div class="container3">
+            <div id="item3">Item</div>
+            <div id="item3">Item</div>
+        </div>
+        <div class="container3">
+            <div id="item3">Item</div>
+            <div id="item3">Item</div>
+        </div>
+        <div class="footer">Footer</div> 
+    </body>
+</html>
